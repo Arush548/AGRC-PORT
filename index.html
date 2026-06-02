@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arish — Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-trail" id="cursorTrail"></div>
+
+  <!-- Loader -->
+  <div class="loader" id="loader">
+    <div class="loader-inner">
+      <span class="loader-count" id="loaderCount">0</span>
+      <div class="loader-bar"><div class="loader-fill" id="loaderFill"></div></div>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="nav" id="nav">
+    <a href="#" class="nav-logo">AR<span>.</span></a>
+    <div class="nav-links">
+      <a href="#about" class="nav-link">About</a>
+      <a href="#work" class="nav-link">Work</a>
+      <a href="#skills" class="nav-link">Skills</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </div>
+    <button class="nav-menu" id="navMenu" aria-label="Menu">
+      <span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <div class="mobile-menu-inner">
+      <a href="#about" class="mobile-link">About</a>
+      <a href="#work" class="mobile-link">Work</a>
+      <a href="#skills" class="mobile-link">Skills</a>
+      <a href="#contact" class="mobile-link">Contact</a>
+    </div>
+  </div>
+
+  <!-- Hero -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="hero-grid"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-tag reveal-up">Available for work</div>
+      <h1 class="hero-title">
+        <span class="reveal-up delay-1">Crafting</span>
+        <span class="reveal-up delay-2"><em>digital</em> experiences</span>
+        <span class="reveal-up delay-3">that matter.</span>
+      </h1>
+      <p class="hero-sub reveal-up delay-4">
+        Full-stack developer &amp; UI/UX designer building products<br />
+        that are fast, beautiful, and purposeful.
+      </p>
+      <div class="hero-actions reveal-up delay-5">
+        <a href="#work" class="btn btn-primary">View My Work</a>
+        <a href="#contact" class="btn btn-ghost">Let's Talk</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+    <div class="hero-stats">
+      <div class="stat reveal-up delay-3">
+        <span class="stat-num" data-target="20">0</span><span>+</span>
+        <p>Projects Done</p>
+      </div>
+      <div class="stat reveal-up delay-4">
+        <span class="stat-num" data-target="15">0</span><span>+</span>
+        <p>Happy Clients</p>
+      </div>
+      <div class="stat reveal-up delay-5">
+        <span class="stat-num" data-target="3">0</span><span>+</span>
+        <p>Years Experience</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Marquee -->
+  <div class="marquee-wrap">
+    <div class="marquee-track">
+      <span>UI/UX Design</span><span class="dot">✦</span>
+      <span>Full-Stack Development</span><span class="dot">✦</span>
+      <span>React &amp; Next.js</span><span class="dot">✦</span>
+      <span>Node.js</span><span class="dot">✦</span>
+      <span>Motion Design</span><span class="dot">✦</span>
+      <span>Branding</span><span class="dot">✦</span>
+      <span>UI/UX Design</span><span class="dot">✦</span>
+      <span>Full-Stack Development</span><span class="dot">✦</span>
+      <span>React &amp; Next.js</span><span class="dot">✦</span>
+      <span>Node.js</span><span class="dot">✦</span>
+      <span>Motion Design</span><span class="dot">✦</span>
+      <span>Branding</span><span class="dot">✦</span>
+    </div>
+  </div>
+
+  <!-- About -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-left">
+          <div class="section-label reveal-up">About Me</div>
+          <h2 class="section-title reveal-up delay-1">
+            I build things<br />people <em>love</em> to use.
+          </h2>
+          <p class="about-text reveal-up delay-2">
+            Hey, I'm Arish — a full-stack developer and designer who bridges the gap between great design and solid engineering. I'm obsessed with creating digital experiences that feel effortless.
+          </p>
+          <p class="about-text reveal-up delay-3">
+            Whether it's a sleek landing page, a complex web app, or a polished UI system — I bring the same care and precision to everything I build.
+          </p>
+          <a href="#contact" class="btn btn-primary reveal-up delay-4">Work with me</a>
+        </div>
+        <div class="about-right">
+          <div class="about-image-wrap reveal-up delay-2">
+            <div class="about-image">
+              <div class="about-image-inner">
+                <div class="avatar-placeholder">
+                  <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="100" cy="80" r="40" fill="#ffffff10" stroke="#ffffff20" stroke-width="1"/>
+                    <ellipse cx="100" cy="170" rx="65" ry="40" fill="#ffffff10" stroke="#ffffff20" stroke-width="1"/>
+                  </svg>
+                  <span>AR</span>
+                </div>
+              </div>
+            </div>
+            <div class="about-badge">
+              <span>Open to</span>
+              <strong>Opportunities</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Work / Projects -->
+  <section class="work section" id="work">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label reveal-up">Selected Work</div>
+        <h2 class="section-title reveal-up delay-1">Projects that<br /><em>speak for themselves.</em></h2>
+      </div>
+
+      <!-- Filter Tabs -->
+      <div class="filter-tabs reveal-up delay-2">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="web">Web Apps</button>
+        <button class="filter-btn" data-filter="design">UI/UX</button>
+        <button class="filter-btn" data-filter="mobile">Mobile</button>
+      </div>
+
+      <!-- Projects Grid -->
+      <div class="projects-grid" id="projectsGrid">
+
+        <div class="project-card reveal-up" data-category="web" data-delay="0">
+          <div class="project-thumb">
+            <div class="project-thumb-bg" style="--c1:#6C63FF;--c2:#1a1a2e"></div>
+            <div class="project-thumb-content">
+              <div class="project-thumb-icon">⚡</div>
+            </div>
+            <div class="project-overlay">
+              <a href="#" class="project-link-btn">View Project ↗</a>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-meta">
+              <span class="project-tag">Web App</span>
+              <span class="project-year">2024</span>
+            </div>
+            <h3 class="project-title">E-Commerce Platform</h3>
+            <p class="project-desc">Full-stack shopping experience with real-time inventory, Stripe payments, and an admin dashboard.</p>
+            <div class="project-tech">
+              <span>Next.js</span><span>Node.js</span><span>PostgreSQL</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal-up large" data-category="design" data-delay="100">
+          <div class="project-thumb">
+            <div class="project-thumb-bg" style="--c1:#FF6B6B;--c2:#1a0d0d"></div>
+            <div class="project-thumb-content">
+              <div class="project-thumb-icon">🎨</div>
+            </div>
+            <div class="project-overlay">
+              <a href="#" class="project-link-btn">View Project ↗</a>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-meta">
+              <span class="project-tag">UI/UX Design</span>
+              <span class="project-year">2024</span>
+            </div>
+            <h3 class="project-title">Finance App Redesign</h3>
+            <p class="project-desc">Complete redesign of a banking app — improving onboarding conversion by 40% through user-centered design.</p>
+            <div class="project-tech">
+              <span>Figma</span><span>Prototyping</span><span>User Research</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal-up" data-category="mobile" data-delay="200">
+          <div class="project-thumb">
+            <div class="project-thumb-bg" style="--c1:#00D4AA;--c2:#0a1a16"></div>
+            <div class="project-thumb-content">
+              <div class="project-thumb-icon">📱</div>
+            </div>
+            <div class="project-overlay">
+              <a href="#" class="project-link-btn">View Project ↗</a>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-meta">
+              <span class="project-tag">Mobile App</span>
+              <span class="project-year">2024</span>
+            </div>
+            <h3 class="project-title">Fitness Tracker App</h3>
+            <p class="project-desc">Cross-platform fitness app with AI-powered workout recommendations and progress analytics.</p>
+            <div class="project-tech">
+              <span>React Native</span><span>Firebase</span><span>ML Kit</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal-up" data-category="web" data-delay="100">
+          <div class="project-thumb">
+            <div class="project-thumb-bg" style="--c1:#F7C59F;--c2:#1a120a"></div>
+            <div class="project-thumb-content">
+              <div class="project-thumb-icon">🌐</div>
+            </div>
+            <div class="project-overlay">
+              <a href="#" class="project-link-btn">View Project ↗</a>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-meta">
+              <span class="project-tag">Web App</span>
+              <span class="project-year">2023</span>
+            </div>
+            <h3 class="project-title">SaaS Dashboard</h3>
+            <p class="project-desc">Data visualization dashboard for a SaaS analytics tool with real-time charts and team collaboration.</p>
+            <div class="project-tech">
+              <span>React</span><span>D3.js</span><span>WebSockets</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal-up large" data-category="web" data-delay="200">
+          <div class="project-thumb">
+            <div class="project-thumb-bg" style="--c1:#A78BFA;--c2:#0f0a1a"></div>
+            <div class="project-thumb-content">
+              <div class="project-thumb-icon">🤖</div>
+            </div>
+            <div class="project-overlay">
+              <a href="#" class="project-link-btn">View Project ↗</a>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-meta">
+              <span class="project-tag">AI / Web App</span>
+              <span class="project-year">2025</span>
+            </div>
+            <h3 class="project-title">AI Content Generator</h3>
+            <p class="project-desc">Web platform that leverages LLMs to generate, edit, and publish marketing content at scale.</p>
+            <div class="project-tech">
+              <span>Next.js</span><span>OpenAI</span><span>Supabase</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal-up" data-category="design" data-delay="300">
+          <div class="project-thumb">
+            <div class="project-thumb-bg" style="--c1:#FB923C;--c2:#1a0d02"></div>
+            <div class="project-thumb-content">
+              <div class="project-thumb-icon">✦</div>
+            </div>
+            <div class="project-overlay">
+              <a href="#" class="project-link-btn">View Project ↗</a>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-meta">
+              <span class="project-tag">Branding / UI</span>
+              <span class="project-year">2023</span>
+            </div>
+            <h3 class="project-title">Brand Identity System</h3>
+            <p class="project-desc">End-to-end brand identity — logo, design system, web presence for a tech startup.</p>
+            <div class="project-tech">
+              <span>Figma</span><span>Illustrator</span><span>Webflow</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section class="skills section" id="skills">
+    <div class="container">
+      <div class="skills-grid">
+        <div class="skills-left">
+          <div class="section-label reveal-up">My Toolkit</div>
+          <h2 class="section-title reveal-up delay-1">Skills &amp;<br /><em>Technologies.</em></h2>
+          <p class="skills-text reveal-up delay-2">
+            I work across the full stack — from pixel-perfect UIs to robust back-end systems. Here's what I bring to every project.
+          </p>
+        </div>
+        <div class="skills-right">
+          <div class="skills-categories">
+
+            <div class="skill-category reveal-up delay-1">
+              <div class="skill-cat-header">
+                <span class="skill-cat-icon">⚙️</span>
+                <h4>Frontend</h4>
+              </div>
+              <div class="skill-pills">
+                <span>React</span><span>Next.js</span><span>TypeScript</span>
+                <span>Tailwind CSS</span><span>Framer Motion</span><span>GSAP</span>
+              </div>
+            </div>
+
+            <div class="skill-category reveal-up delay-2">
+              <div class="skill-cat-header">
+                <span class="skill-cat-icon">🔧</span>
+                <h4>Backend</h4>
+              </div>
+              <div class="skill-pills">
+                <span>Node.js</span><span>Express</span><span>Python</span>
+                <span>PostgreSQL</span><span>MongoDB</span><span>Redis</span>
+              </div>
+            </div>
+
+            <div class="skill-category reveal-up delay-3">
+              <div class="skill-cat-header">
+                <span class="skill-cat-icon">🎨</span>
+                <h4>Design</h4>
+              </div>
+              <div class="skill-pills">
+                <span>Figma</span><span>Prototyping</span><span>UI Systems</span>
+                <span>User Research</span><span>Wireframing</span>
+              </div>
+            </div>
+
+            <div class="skill-category reveal-up delay-4">
+              <div class="skill-cat-header">
+                <span class="skill-cat-icon">☁️</span>
+                <h4>DevOps &amp; Cloud</h4>
+              </div>
+              <div class="skill-pills">
+                <span>AWS</span><span>Vercel</span><span>Docker</span>
+                <span>GitHub Actions</span><span>Linux</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process -->
+  <section class="process section">
+    <div class="container">
+      <div class="section-label reveal-up">How I Work</div>
+      <h2 class="section-title reveal-up delay-1">A process built for<br /><em>great outcomes.</em></h2>
+      <div class="process-steps">
+        <div class="process-step reveal-up delay-1">
+          <div class="step-num">01</div>
+          <h3>Discover</h3>
+          <p>Deep dive into your goals, users, and constraints. Every decision starts with understanding the problem.</p>
+        </div>
+        <div class="process-step reveal-up delay-2">
+          <div class="step-num">02</div>
+          <h3>Design</h3>
+          <p>Wireframes, prototypes, and design systems — validated with real feedback before a line of code is written.</p>
+        </div>
+        <div class="process-step reveal-up delay-3">
+          <div class="step-num">03</div>
+          <h3>Build</h3>
+          <p>Clean, scalable code with continuous delivery. You see progress every week, not just at the end.</p>
+        </div>
+        <div class="process-step reveal-up delay-4">
+          <div class="step-num">04</div>
+          <h3>Launch</h3>
+          <p>Thorough testing, performance optimization, and smooth deployment. Then I stick around for support.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="contact-wrap">
+        <div class="contact-left">
+          <div class="section-label reveal-up">Get In Touch</div>
+          <h2 class="section-title reveal-up delay-1">Let's build something<br /><em>remarkable.</em></h2>
+          <p class="contact-text reveal-up delay-2">
+            Have a project in mind or just want to chat? I'm always open to new opportunities and interesting conversations.
+          </p>
+          <div class="contact-links reveal-up delay-3">
+            <a href="mailto:arishcatada2007@gmail.com" class="contact-link">
+              <span class="contact-link-icon">✉</span>
+              <div>
+                <small>Email</small>
+                <span>arishcatada2007@gmail.com</span>
+              </div>
+            </a>
+            <a href="#" class="contact-link">
+              <span class="contact-link-icon">in</span>
+              <div>
+                <small>LinkedIn</small>
+                <span>linkedin.com/in/arish</span>
+              </div>
+            </a>
+            <a href="#" class="contact-link">
+              <span class="contact-link-icon">gh</span>
+              <div>
+                <small>GitHub</small>
+                <span>github.com/arish</span>
+              </div>
+            </a>
+          </div>
+        </div>
+        <div class="contact-right reveal-up delay-2">
+          <form class="contact-form" id="contactForm">
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" placeholder="John Doe" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="john@example.com" required />
+            </div>
+            <div class="form-group">
+              <label for="project">Project Type</label>
+              <select id="project" name="project">
+                <option value="">Select a service</option>
+                <option>Web Development</option>
+                <option>UI/UX Design</option>
+                <option>Full-Stack Project</option>
+                <option>Consultation</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4" placeholder="Tell me about your project..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary full-width">
+              <span>Send Message</span>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M1 8h14M9 2l6 6-6 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <div class="form-success" id="formSuccess">
+              Message sent! I'll get back to you soon.
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <a href="#" class="nav-logo">AR<span>.</span></a>
+        <p>Built with care. Designed with purpose.</p>
+        <div class="footer-socials">
+          <a href="#" aria-label="GitHub">GH</a>
+          <a href="#" aria-label="LinkedIn">LI</a>
+          <a href="#" aria-label="Twitter">TW</a>
+          <a href="#" aria-label="Dribbble">DR</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Arish. All rights reserved.</p>
+        <a href="#hero" class="back-top">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
